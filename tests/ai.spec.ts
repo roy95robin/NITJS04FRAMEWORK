@@ -18,4 +18,8 @@ Payment Page
 Make sure there is page class created for cart and payment separetly and also testclass created for both cart and payment separately
 If there is any requirement of testdata for payment page, then add that in the testdata folder as separate payment data only
 
+// traditional way of writting the code is no longer present in the market. 
+
+Use of agents is very important in the current market.
+
 */
