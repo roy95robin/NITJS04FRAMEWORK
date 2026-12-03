@@ -44,7 +44,14 @@ Version control is used to manage the changes in the codebase and also to mainta
 8. git commit -m "new update" (to commit the changes to the local branch)
 9. git push 
  you might encounter some error with suggestion in the above line. 
- 
+
+
+
+
+*/
+/*
+Jenkins Actions:: 
+In order to work with jenkins JAva should be installed in the system.
 
 
 
